@@ -1,0 +1,5 @@
+{
+  "name": "DealSpot",
+  "description": "Discover exclusive deals, track local events, and share savings with the community in Dhaka.",
+  "requestFramePermissions": ["camera"]
+}
